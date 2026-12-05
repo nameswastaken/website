@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Helvetica Neue";
+}
+body::before {
+    content: ""; /* for whatever reason need this?? */
+    position: fixed;
+    inset: 0;
+    background-image: url('bg.webp');
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    inset: -20px;
+    z-index: -1;
+}
+.navbar {
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.navbar button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: "Helvetica Neue";
+    font-size: 28px;
+    margin: 15px;
+    margin-top: 20px;
+}
+.content {
+    width: 85%;
+    padding-bottom: 20px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+}
+.content p {
+    font-size: 22px;
+}
+.blogs {
+    width: 96%;
+    margin: auto;
+}
+.block {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border: 1px solid #bababa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content h1, .content p, .content img {
+    margin-left: 30px;
+}
+.block p {
+    text-align: center;
+    margin: 0;
+}
+.footer {
+    color: white;
+    width: 100%;
+    margin-top: auto;
+    background: #808080;
+    background: linear-gradient(0deg, rgb(0, 0, 0, 0.7) 0%, rgba(255, 255, 255, 0) 100%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.break {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    height: 20px;
+}
+
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url("font/HelveticaNeueLight.otf") format("opentype");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Helvetica Icon";
+    src: url("font/icons.ttf") format("truetype");
+    font-weight: 400;
+}
+.socials {
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.socials img {
+    width: auto;
+    height: 20px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.discord-status-card {
+    margin-left: auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px; 
+}
+.discordpicture {
+    display: flex;
+    flex-direction: row;
+}
+.discordcontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: right;
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+.discordcontent p {
+    margin: 0;
+}
+#discord-pfp {
+    height: 50px;
+    width: auto;
+    margin-right: 20px;
+    margin-left: 10px;
+}
+#discord-status-emoji {
+    width: max-content;
+    align-self: flex-start;
+    white-space: nowrap;
+}
+
+#discord-status-emoji.scroll {
+    animation:
+        single 5s ease-in-out forwards,
+        clip 0s 5s forwards;   /* starts at 6s, right when "single" ends */
+}
+
+@keyframes clip {
+    to {
+        width: 250px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+@keyframes single {
+    0%, 15% {
+        transform: translateX(0);
+    }
+    50%, 60% {
+        transform: translateX(min(0px, calc(-100% + 250px)));
+    }
+    85%, 100% {
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 767px) {
+  .discordcontent {
+    display: none;
+  }
+}

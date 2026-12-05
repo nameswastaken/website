@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:cc="http://creativecommons.org/ns#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     width="137.78885mm"
+     height="91.148293mm"
+     viewBox="0 0 137.78885 91.148292"
+     version="1.1"
+     id="svg8">
+  <metadata id="metadata5">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="layer1" transform="translate(-320.65186,17.961542)">
+    <!-- White rounded rectangle with the play triangle removed as a transparent cutout. -->
+    <path
+       id="main-shape"
+       fill="#ffffff"
+       fill-rule="evenodd"
+       d="M 337.849776,-17.961542
+          H 441.242794
+          A 17.197916,17.197916 0 0 1 458.440710,-0.763626
+          V 55.988835
+          A 17.197916,17.197916 0 0 1 441.242794,73.186751
+          H 337.849776
+          A 17.197916,17.197916 0 0 1 320.651860,55.988835
+          V -0.763626
+          A 17.197916,17.197916 0 0 1 337.849776,-17.961542
+          Z
+          M 372.927690,49.697475
+          L 372.885518,5.019059
+          L 414.091432,27.323955
+          Z" />
+  </g>
+</svg>
