@@ -14,7 +14,7 @@ fetch(`https://api.lanyard.rest/v1/users/${CHUNGUSMEID}`)
         pfp.src = `https://cdn.discordapp.com/avatars/${data.discord_user.id}/${data.discord_user.avatar}.png`;
 
         const nameEl = document.getElementById('discord-name');
-        nameEl.textContent = data.discord_user.username + "says...";
+        nameEl.textContent = data.discord_user.username + " says...";
 
         const customStatus = data.activities?.find(a => a.type === 4);
         const emojiEl = document.getElementById('discord-status-emoji');
