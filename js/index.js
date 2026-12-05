@@ -1,4 +1,4 @@
-const LASTEDITED = "12/4/26";
+const LASTEDITED = "12/5/26";
 const lastEditedFooter = document.getElementById("lud");
 lastEditedFooter.textContent = `last updated: ${LASTEDITED}`;
 
@@ -14,7 +14,7 @@ fetch(`https://api.lanyard.rest/v1/users/${CHUNGUSMEID}`)
         pfp.src = `https://cdn.discordapp.com/avatars/${data.discord_user.id}/${data.discord_user.avatar}.png`;
 
         const nameEl = document.getElementById('discord-name');
-        nameEl.textContent = data.discord_user.username + " says...";
+        nameEl.textContent = data.discord_user.username;
 
         const customStatus = data.activities?.find(a => a.type === 4);
         const emojiEl = document.getElementById('discord-status-emoji');
@@ -54,4 +54,15 @@ function copy() {
     const ptext = document.getElementById("addrecommend");
     navigator.clipboard.writeText(`<a href="https://nameswastaken.github.io/website"><img src="https://github.com/nameswastaken/website/blob/f16c6cc87f27ced6c47480700278a4bed633abd5/icns/pa.png?raw=true"></a>`);
     ptext.textContent = "Or add mine! (copied!)";
+}
+
+let warningtext = document.getElementById("warningtext");
+let warning = document.querySelector(".warning");
+
+
+// use this to set warnings 
+warningtext.textContent = "";
+
+if (warningtext.textContent == "") {
+    warning.style.display = "none";
 }
