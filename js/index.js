@@ -49,3 +49,9 @@ if (window.innerWidth <= 500) {
     blogsButton.style.fontFamily = 'Helvetica Icon';
     blogsButton.textContent = "";
 }
+
+function copy() {
+    const ptext = document.getElementById("addrecommend");
+    navigator.clipboard.writeText(`<a href="https://nameswastaken.github.io/website"><img src="https://github.com/nameswastaken/website/blob/f16c6cc87f27ced6c47480700278a4bed633abd5/icns/pa.png?raw=true"></a>`);
+    ptext.textContent = "Or add mine! (copied!)";
+}
