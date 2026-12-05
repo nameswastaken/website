@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>old man simulator</title>
+</head>
+<body>
+    <h1>make old man sentences</h1>
+    <p id="thing">---</p>
+    <button onClick="generate();">make</button>
+</body>
+<script>
+    const para = document.getElementById("thing");
+    const prompt = [
+        async () => `what are these ${await getWord("noun")} can they take a picture of my grandchildren`,
+        async () => `how do you use ${await getWord("noun")}`,
+        async () => `i hate ${await getWord("noun")}. it offends my kind.`,
+        async () => `i love those ${await getWord("noun")} because it makes me ${await getWord("adjective")}`,
+        async () => `what do ${await getWord("noun")} what does it even do for this country`,
+        async () => `these youngins with their ${await getWord("noun")}`,
+        async () => `we didnt vote for no ${await getWord("noun")} and im gonna fight to make sure it stays out of it`,
+        async () => `back in my day we didnt have ${await getWord("noun")}, we just stared at ${await getWord("noun")} and liked it`,
+        async () => `turn down that ${await getWord("noun")}! im trying to watch the weather channel`,
+        async () => `my knees hurt every time it gets ${await getWord("adjective")} outside`,
+        async () => `nobody wants to ${await getWord("verb")} anymore. everyone is too busy being ${await getWord("adjective")}`,
+        async () => `excuse me sir how do i download ${await getWord("noun")} onto my facebook`,
+        async () => `doctor told me to stop eating ${await getWord("noun")} because my blood is too ${await getWord("adjective")}`,
+        async () => `who put ${await getWord("noun")} in my computer?? i did not authorize this`,
+        async () => `if i see one more teenager ${await getWord("verb")}ing on my lawn im calling the ${await getWord("noun")}`,
+        async () => `the price of ${await getWord("noun")} has gone up 400 percent since 1984`,
+        async () => `my grandson tried to explain ${await getWord("noun")} to me and now my back hurts`,
+        async () => `why do my ${await getWord("noun")}s hate me`
+    ];
+    async function generate() {
+        let decide = prompt[Math.floor(Math.random() * prompt.length)];
+        para.textContent = await decide();
+    }
+    async function getWord(type) {
+        const res = await fetch(`https://randomapi.dev/api/words?type=${type}&count=1&format=json`);
+        const { data } = await res.json();
+        return data[0].word;
+    }
+</script>
+</html>
