@@ -61,7 +61,7 @@ let warning = document.querySelector(".warning");
 
 
 // use this to set warnings 
-warningtext.textContent = "Fascism Sucks! Tell your neighbors!";
+warningtext.textContent = "";
 
 if (warningtext.textContent == "") {
     warning.style.display = "none";
